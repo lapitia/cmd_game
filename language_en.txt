@@ -1,0 +1,61 @@
+welcome1|You wake up in a world full of darkness. What lies ahead? Is there any way to escape?
+welcome2|Try to overcome your own demons and weakness. Good luck, Wandering Soul.
+ready|Are you ready to begin your journey?
+typeyes|Type 'yes' to continue: 
+inventory_text|-- Inventory --
+inventory_empty_text|Inventory is empty.
+player_art|It's you <3
+returning|Press any key to return to the game...
+player_health|Player Health (HP):
+mana|Mana (MP):
+peace_points_text|Peace Points:
+aggression_points_text|Aggression Points:
+escape_points_text|Escape Points:
+controls|Move with WASD (or arrow keys). Press I to open inventory. Press Q to quit.
+alive|The monster is defeated but still alive.
+choice|Do you want to (1) Pacify or (2) Kill the monster?
+monster_choice|Enter your choice:
+pacify|You chose to pacify the monster.
+kill|You chose to kill the monster.
+invalid|Invalid choice. Moving on...
+battle_encounter|Encountered a monster! Prepare for battle...
+attack|1. Attack
+use_spell|2. Use Spell
+inv_open|3. Open Inventory
+escaping|4. Escape
+successful_attack|You attack the monster! Monster loses
+hp|HP.
+miss|You missed the attack!
+soul|Soul
+monster_attack|The monster attacks! You lose
+monster_missed|The monster's attack missed!
+spell_book|You open your spell book.
+monster_health|Monster Health:
+escape_attempt|You attempt to escape...
+escaped|You successfully escaped!
+fail_escape|You failed to escape! The monster attacks you.
+invalid2|Invalid choice. Try again.
+defeat|You have been defeated by the monster...
+avail_spells|Available Spells:
+fireball|1. Fireball (Deals high damage, Costs 2 MP)
+heal|2. Heal (Restores 50 health, Costs 3 MP)
+spell_choice|Enter your spell choice:
+cast_fireball|You cast Fireball! Monster loses
+lack_mp|You do not have enough MP.
+cast_heal|You cast Heal!
+invalid_spell|Invalid spell. You lose your turn.
+action_choice|What do you want to do?
+begin|Great! Let the adventure begin!
+not_ready|It seems you are not ready yet. Take your time, and return when you are prepared.
+thanks|Thank you for playing!
+good_ending|Good ending: The Peaceful Wanderer
+good_ending_text|You continued to live in harmony with monsters, peacefully spending your days. One night you'll turn a corpse, but until then, this life is perfect. Enjoy it fully.
+neutral_ending|Neutral ending: The Warrior
+neutral_ending_text|Bringing pain to others, you brought it upon yourself. Now your soul will always wash in blood as you dive into darkness.
+weak_ending|Ending: Weak soul
+weak_ending_text|Always running away, you fell into a nothing land. There are no feelings, no pain. Just black surface. Wasn't it your wish?
+true_ending|True ending: The Balanced Soul
+true_ending_text|You wake up from the nightmare, looking around frantically. Back to normal, boring life. But you will always carry in the soul what happened.
+final_peace|Final Peace Points:
+final_aggression|Final Aggression Points:
+final_escape|Final Escape Points:

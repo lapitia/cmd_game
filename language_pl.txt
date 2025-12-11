@@ -1,0 +1,61 @@
+welcome1|Budzisz się w świecie pełnym ciemności. Co czeka dalej? Czy jest jakiś sposób na ucieczkę?
+welcome2|Spróbuj pokonać własne demony i słabości. Powodzenia, Wędrująca Dusza.
+ready|Czy jesteś gotowy, aby rozpocząć swoją podróż?
+typeyes|Wpisz „yes”, aby kontynuować:
+inventory_text|-- Inwentarz --
+inventory_empty_text|Inwentarz jest pusty.
+player_art|To ty <3
+returning|Naciśnij dowolny klawisz, aby powrócić do gry...
+player_health|Punkty życia (HP):
+mana|Mana (MP):
+peace_points_text|Punkty pokoju:
+aggression_points_text|Punkty agresji:
+escape_points_text|Punkty ucieczki:
+controls|Poruszaj się za pomocą WASD (lub klawiszy strzałek). Naciśnij I, aby otworzyć inwentarz. Naciśnij Q, aby wyjść.
+alive|Potwór zostaje pokonany, ale wciąż jest żywy.
+choice|Czy chcesz (1) Spacyfikować czy (2) Zabić potwora?
+monster_choice|Wpisz swój wybór:
+pacify|Zdecydowałeś się spacyfikować potwora.
+kill|Zdecydowałeś się zabić potwora.
+invalid|Nieprawidłowy wybór. Idziemy dalej...
+battle_encounter|Spotkałeś potwora! Przygotuj się do bitwy...
+attack|1. Atakować
+use_spell|2. Użyć zaklęcie
+inv_open|3. Otworzyć inwentarz
+escaping|4. Uciec
+successful_attack|Atakujesz potwora! Potwór traci
+hp|HP.
+miss|Przegapiłeś atak!
+soul|Dusza
+monster_attack|Potwór atakuje! Tracisz
+monster_missed|Atak potwora chybił!
+spell_book|Otwierasz księgę zaklęć.
+monster_health|Zdrowie potwora:
+escape_attempt|Probujesz uciec...
+escaped|Udało Ci się uciec!
+fail_escape|Nie udało ci się uciec! Potwór cię atakuje.
+invalid2|Nieprawidłowy wybór. Spróbuj ponownie.
+defeat|Zostałeś pokonany przez potwora...
+avail_spells|Dostępne zaklęcia:
+fireball|1. Kula Ognia (Zadaje duże obrażenia, kosztuje 2 MP)
+heal|2. Uzdrowienie (przywraca 50 punktów zdrowia, kosztuje 3 MP)
+spell_choice|Wpisz wybrane zaklęcie:
+cast_fireball|Rzucasz Kulę Ognia! Potwór traci
+lack_mp|Nie masz wystarczającej liczby MP.
+cast_heal|Korzystasz z uzdrowienia!
+invalid_spell|Nieprawidłowe zaklęcie. Tracisz swoją kolej.
+action_choice|Co chcesz zrobić?
+begin|Świetnie! Niech przygoda się zacznie!
+not_ready|Wygląda na to, że nie jesteś jeszcze gotowy. Nie spiesz się i wróć, gdy będziesz przygotowany.
+thanks|Dziękuję za grę!
+good_ending|Dobre zakończenie: Spokojny wędrowiec
+good_ending_text|Nadal żyjesz w harmonii z potworami, spokojnie spędzając swoje dni. Pewnej nocy zamienisz się w zwłoki, ale do tego czasu to życie jest idealne. Ciesz się nim w pełni.
+neutral_ending|Neutralne zakończenie: Wojownik
+neutral_ending_text|Zadając ból innym, sprowadziłeś go na siebie. Teraz twoja dusza zawsze będzie obmyta krwią, gdy zanurzysz się w ciemność.
+weak_ending|Zakończenie: Słaba dusza
+weak_ending_text|Zawsze uciekając, wpadłeś w krainę niczego. Nie ma żadnych uczuć, nie ma bólu. Tylko czarna powierzchnia. Czy to nie było twoje życzenie?
+true_ending|Prawdziwe zakończenie: Zrównoważona Dusza
+true_ending_text|Budzisz się z koszmaru, rozglądając się gorączkowo. Czas na powrót do normalnego, nudnego życia. Ale zawsze będziesz nosić w duszy to, co się wydarzyło.
+final_peace|Końcowe punkty pokoju:
+final_aggression|Końcowe punkty agresji:
+final_escape|Końcowe punkty ucieczki:
